@@ -1,0 +1,5 @@
+{
+  "name": "AI Image Swap",
+  "description": "An application that uses AI to perform face or clothes swaps between two uploaded images.",
+  "requestFramePermissions": []
+}
